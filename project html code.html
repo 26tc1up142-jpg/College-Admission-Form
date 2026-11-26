@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MITS Admissions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="MITS Admissions home">
+      <div class="brand-mark">M</div>
+      <div>
+        <strong><h3>Madhav Institute of Technology & Science, Gwalior (M.P.) INDIA,
+        Deemed University<br>
+        (Declared under Distinct Category by Ministry of Education, Government of India)<br>
+        NAAC ACCREDITED WITH A++ GRADE</h3></strong>
+        <span>Gwalior</span>
+      </div>
+    </a>
+    <div class="header-actions">
+      <span class="help-text">Need help?</span>
+      <a class="support-link" href="tel:+917489691270">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+       Yash Sahu +91 74896 91270 <br> Uplakshya Tiwari +91 88275 29729
+      </a>
+    </div>
+  </header>
+
+  <main class="page">
+    <aside class="sidebar">
+      <div class="sidebar-heading">
+        <span>Application</span>
+        <strong>Admission 2026-27</strong>
+      </div>
+      <nav class="steps" aria-label="Application steps">
+        <button class="step active" type="button" data-step="1">
+          <span class="step-number">1</span>
+          <span><strong>Personal Details</strong><small>Basic information</small></span>
+        </button>
+        <button class="step" type="button" data-step="2">
+          <span class="step-number">2</span>
+          <span><strong>Family Details</strong><small>Parental information</small></span>
+        </button>
+        <button class="step" type="button" data-step="3">
+          <span class="step-number">3</span>
+          <span><strong>Academic Details</strong><small>Education history</small></span>
+        </button>
+        <button class="step" type="button" data-step="4">
+          <span class="step-number">4</span>
+          <span><strong>Documents</strong><small>Upload certificates</small></span>
+        </button>
+        <button class="step" type="button" data-step="5">
+          <span class="step-number">5</span>
+          <span><strong>Review & Submit</strong><small>Verify application</small></span>
+        </button>
+      </nav>
+      <div class="progress-card">
+        <div class="progress-copy"><span>Application progress</span><strong id="progressText">20%</strong></div>
+        <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+      </div>
+    </aside>
+
+    <section class="form-panel">
+      <form id="admissionForm" novalidate>
+        <section class="form-section active" data-section="1">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Step 1 of 5</p>
+              <h1>Personal Details</h1>
+              <p>Please enter your details exactly as they appear on official documents.</p>
+            </div>
+            <span class="required-note"><b>*</b> Required fields</span>
+          </div>
+
+          <div class="form-grid">
+            <label class="field span-2">Full Name <b>*</b>
+              <input name="fullName" type="text" placeholder="Enter your full name" required>
+            </label>
+            <label class="field">Email Address <b>*</b>
+              <input name="email" type="email" placeholder="you@example.com" required>
+            </label>
+            <label class="field">Mobile Number <b>*</b>
+              <div class="phone-input"><span>+91</span><input name="phone" type="tel" maxlength="10" minlength="10" pattern="[0-9]{10}" inputmode="numeric" placeholder="7489691270" required></div>
+            </label>
+            <label class="field">Date of Birth <b>*</b>
+              <input name="dob" type="date" required>
+            </label>
+            <label class="field">Gender <b>*</b>
+              <select name="gender" required>
+                <option value="">Select gender</option>
+                <option>Male</option><option>Female</option><option>Other</option>
+              </select>
+            </label>
+            <label class="field span-2">Address <b>*</b>
+              <input name="address" type="text" placeholder="House no., street, area" required>
+            </label>
+            <label class="field">State <b>*</b>
+              <select name="state" required>
+                <option value="">Select state</option>
+                <option>Madhya Pradesh</option><option>Rajasthan</option><option>Uttar Pradesh</option><option>Maharashtra</option><option>Delhi</option><option>Other</option>
+              </select>
+            </label>
+            <label class="field">City <b>*</b>
+              <input name="city" type="text" placeholder="Enter city" required>
+            </label>
+          </div>
+        </section>
+        <section class="form-section" data-section="2">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Step 2 of 5</p>
+              <h1>Family Details</h1>
+              <p>Tell us about your family background.</p>
+            </div>
+          </div>
+          <div class="form-grid">
+            <label class="field">Father's Name <b>*</b>
+              <input name="fatherName" type="text" placeholder="Enter father's name" required>
+            </label>
+            <label class="field">Mother's Name <b>*</b>
+              <input name="motherName" type="text" placeholder="Enter mother's name" required>
+            </label>
+            <label class="field">Father's Occupation
+              <input name="fatherOccupation" type="text" placeholder="Enter occupation">
+            </label>
+            <label class="field">Mother's Occupation
+              <input name="motherOccupation" type="text" placeholder="Enter occupation">
+            </label>
+            <label class="field">Father's Mobile Number <b>*</b>
+              <div class="phone-input"><span>+91</span><input name="guardianPhone" type="tel" maxlength="10" minlength="10" pattern="[0-9]{10}" inputmode="numeric" placeholder="7489691270" required></div>
+            </label>
+            <label class="field">Alternate Mobile Number
+              <div class="phone-input"><span>+91</span><input name="alternatePhone" type="tel" maxlength="10" pattern="[0-9]{10}" inputmode="numeric" placeholder="7489691270"></div>
+            </label>
+            <label class="field">Annual Family Income <b>*</b>
+              <input name="annualIncome" type="number" min="0" step="1" placeholder="Enter annual income in INR" required>
+            </label>
+            <label class="field">Category <b>*</b>
+              <select name="category" required>
+                <option value="">Select category</option>
+                <option>General</option>
+                <option>OBC</option>
+                <option>OBC-NCL</option>
+                <option>SC</option>
+                <option>ST</option>
+                <option>EWS</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <section class="form-section" data-section="3">
+          <div class="section-heading">
+            <div><p class="eyebrow">Step 3 of 5</p><h1>Academic Details</h1><p>Tell us about the program you want to apply for.</p></div>
+          </div>
+          <div class="form-grid">
+            <label class="field span-2">Preferred Program <b>*</b>
+              <select name="program" required><option value="">Select program</option><option>B.Tech - Computer Science and Engineering</option><option>B.Tech - Computer Science and Technology</option><option>B.Tech - Computer Science and Design</option><option>B.Tech - Computer Science and Business Systems</option><option>B.Tech - Artificial Intelligence</option><option>B.Tech - Information Technology</option><option>B.Tech - Internet of Things</option><option>B.Tech - Mathematics and Computing</option><option>B.Tech - Mechanical Engineering</option><option>B.Tech - Civil Engineering</option><option>MBA</option><option>MCA</option>
+              </select>
+            </label>
+            <label class="field">Class XII Board <b>*</b><input name="board" type="text" placeholder="e.g. CBSE / MP Board" required></label>
+            <label class="field">Class XII Percentage <b>*</b><input name="percentage" type="number" min="0" max="100" step="0.01" placeholder="e.g. 85.50" required></label>
+            <label class="field">PCM / Best Subjects <b>*</b><input name="score" type="number" min="0" max="100" placeholder="Percentage" required></label>
+            <label class="field">Year of Passing <b>*</b><select name="passingYear" required><option value="">Select year</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option></select></label>
+          </div>
+        </section>
+
+        <section class="form-section" data-section="4">
+          <div class="section-heading">
+            <div><p class="eyebrow">Step 4 of 5</p><h1>Upload Documents</h1><p>Upload clear PDF or image files. Maximum size: 5 MB each.</p></div>
+          </div>
+          <div class="uploads">
+            <label class="upload-box"><input name="photo" type="file" accept=".jpg,.jpeg,.png" required><div class="upload-icon">↑</div><strong>Passport Photograph</strong><span>JPG or PNG, max 5 MB</span><b>Choose file</b></label>
+            <label class="upload-box"><input name="marksheet10" type="file" accept=".pdf,.jpg,.jpeg,.png" required><div class="upload-icon">↑</div><strong>Class X Marksheet</strong><span>PDF, JPG or PNG, max 5 MB</span><b>Choose file</b></label>
+            <label class="upload-box"><input name="marksheet" type="file" accept=".pdf,.jpg,.jpeg,.png" required><div class="upload-icon">↑</div><strong>Class XII Marksheet</strong><span>PDF, JPG or PNG, max 5 MB</span><b>Choose file</b></label>
+            <label class="upload-box" id="categoryCertificateBox"><input name="categoryCertificate" type="file" accept=".pdf,.jpg,.jpeg,.png"><div class="upload-icon">↑</div><strong>Category Certificate</strong><span>Only required for EWS / OBC-NCL</span><b>Choose file</b></label>
+            <label class="upload-box"><input name="signature" type="file" accept=".jpg,.jpeg,.png" required><div class="upload-icon">↑</div><strong>Candidate Signature</strong><span>JPG or PNG, max 5 MB</span><b>Choose file</b></label>
+            <label class="upload-box"><input name="incomeCertificate" type="file" accept=".pdf,.jpg,.jpeg,.png" required><div class="upload-icon">↑</div><strong>Income Certificate</strong><span>PDF, JPG or PNG, max 5 MB</span><b>Choose file</b></label>
+            <label class="upload-box"><input name="domicileCertificate" type="file" accept=".pdf,.jpg,.jpeg,.png" required><div class="upload-icon">↑</div><strong>Domicile Certificate</strong><span>PDF, JPG or PNG, max 5 MB</span><b>Choose file</b></label>
+          </div>
+        </section>
+
+        <section class="form-section" data-section="5">
+          <div class="section-heading">
+            <div><p class="eyebrow">Step 5 of 5</p><h1>Review &  Submit</h1><p>Review your information before submitting the application.</p></div>
+          </div>
+          <div class="review-card">
+            <h3>Application Summary</h3>
+            <dl id="reviewList"></dl>
+          </div>
+          <label class="declaration"><input name="declaration" type="checkbox" required><span>I declare that the information provided is true and complete. I accept the institute's admission rules and policies.</span></label>
+        </section>
+
+        <div class="form-footer">
+          <button id="backBtn" class="btn secondary" type="button" disabled>
+            <span>←</span> Back
+          </button>
+          <button id="nextBtn" class="btn primary" type="button">
+            Save Continue <span>→</span>
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status">Application submitted successfully</div>
+  <script src="script.js"></script>
+</body>
+</html>
